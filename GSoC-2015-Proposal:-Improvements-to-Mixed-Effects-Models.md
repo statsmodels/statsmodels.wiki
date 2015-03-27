@@ -6,7 +6,7 @@
 
  
 
-## **Sub-organization:** statsmodels[ [https://github.com/statsmodels/statsmodels](https://github.com/statsmodels/statsmodels)]
+## **Sub-organization:** statsmodels 
 
 ##  Student Information
 
