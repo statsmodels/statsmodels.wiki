@@ -70,6 +70,10 @@ Please post your contributions below!
 
 + Cross sectional smoothing of NHANES data [HTML View](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/uu936njshiti7ymdh0dp.ipynb?create=1)
 
+#### Mediation analysis
+
++ Mediation analysis in a [political framing](http://nbviewer.ipython.org/urls/umich.box.com/shared/static/jpmd9y99259u6dv0rj6p46993981m7zm.ipynb) study.
+
 #### Survival analysis
 
 + Basic proportional hazards regression in Statsmodels, R, and Stata [HTML View]
