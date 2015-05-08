@@ -32,14 +32,14 @@ class PoissonMixed2(MixedMixin, Poisson):
 ```
 
 ```
-                                ...
-                                 |
-                         LikelihoodModel
-                                 |
-                                ...
-                                 |
-MixedMixin      - >  Poisson
-        |
+                            ...
+                             |
+                      LikelihoodModel
+                             |
+                            ...
+                             |
+MixedMixin      - >       Poisson
+    |
 PoissonMixed
 ```
 
@@ -71,7 +71,7 @@ The `MixedMixin` is more complicated. It takes the super `loglikeobs`, e.g. of `
 This could be nested, although I haven't tried it yet:
 
 ```
-class PoissonPenalizedMixed(PenalizedMixin, MixedMixin, Poisson):
+class PoissonMixedPenalized(PenalizedMixin, MixedMixin, Poisson):
     pass
 ```
 
