@@ -133,6 +133,7 @@ June 8 - June 14
 </td>
     <td>
 -- <strike>Implement generic class for performing  non-cholmod based cholesky decompositions</strike>
+ <br/>
 -- Kerby's PR makes use of Patsy to process formula on every group, which possibly can be slower. I need to figure out an alternate way to get this done
 <br/>
 -- Documentation and Unit tests</td>
@@ -145,7 +146,9 @@ June 15 - June 21,
 June 22 - June 28</td>
     <td>
 --  <strike>Implementation of crossed random effects support using non-cholmod support</strike>
+ <br/>
 -- Support for heteroscedastic residual errors, add notebooks explaining everything with examples
+ <br/>
 -- Tests and documentation
 </td>
   </tr>
@@ -156,8 +159,9 @@ June 29 - July 5
 </td>
     <td>
 -- <strike>Implement support for variance components models for constrained random effects</strike>
+ <br/>
 --  Kerby mentions about adding time-series like covariances at the top-level, which I need to read about
-
+ <br/>
 
 -- Tests and Documentation</td>
   </tr>
@@ -165,14 +169,17 @@ June 29 - July 5
     <td>Midterm Deliverables</td>
     <td>
 --  <strike>A generic non cholmod for sparse calculations</strike>
-
+ <br/>
 --  <strike>Support  for crossed random effects</strike>
-
+ <br/>
 --  <strike>Support for specifying variance component models</strike>
-
+ <br/>
 -- Support for heteroskedasticity 
+ <br/>
 -- Improvements, fixes and notebooks for Kerby's PR: More examples, unit tests, A better way to handle formula over the current approach
+ <br/>
 --  Benchmarking, Cythonizing wherever required[This is too vague right now]
+ <br/>
 
 </td>
   </tr>
@@ -184,7 +191,7 @@ July 6 - July 12,
 </td>
     <td>
 --  Port `fastml` methods from `lmm`
-
+ <br/>
 -- Tests and documentation</td>
   </tr>
   <tr>
@@ -195,7 +202,7 @@ July 13 - July 19
 </td>
     <td>
 --  Port `fastml` methods from `lmm`
-
+ <br/>
 -- Tests and documentation</td>
   </tr>
   <tr>
@@ -205,7 +212,7 @@ Week 9
 July 20 - July 26 </td>
     <td>
 -- Port ‘fastmode` from lmm R package
-
+ <br/>
 -- Tests and documentation
 </td>
   </tr>
@@ -216,7 +223,7 @@ Week 10 and Week 11
 July 27 - August 2</td>
     <td>
 -- Support for nonlinear models
-
+ <br/>
 -- Tests and documentation</td>
   </tr>
   <tr>
@@ -225,9 +232,9 @@ Week 12
 
 August 3 - August 9</td>
     <td>-- Code Profiling
-
+ <br/>
 -- iPython Notebook demos
-
+ <br/>
 -- Tests and documentation
 </td>
   </tr>
