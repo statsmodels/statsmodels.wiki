@@ -111,7 +111,7 @@ Community Bonding Period
 
 27 April - 24 May</td>
     <td>
---  Chalk out all possible non-cholmod ways of handling sparse cases. This would require understanding the discussions in [1] and [2], taking mentors and statsmodels community’s input.</td>
+--  <strike>Chalk out all possible non-cholmod ways of handling sparse cases. This would require understanding the discussions in [1] and [2], taking mentors and statsmodels community’s input.</strike></td>
   </tr>
   <tr>
     <td>
@@ -120,7 +120,8 @@ Week 1
 May 25 - May 31
 </td>
     <td>
--- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models Books, such as the one by [West](http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991/) <br/>
+-- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models Books, such as the one by <a href=  ="http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991/">West</a>
+ <br/>
 -- Documentation and Unit tests</td>
   </tr>
   <tr>
@@ -131,9 +132,9 @@ June 1- June 7,
 June 8 - June 14
 </td>
     <td>
--- ~~Implement generic class for performing  non-cholmod based cholesky decompositions~~
+-- <strike>Implement generic class for performing  non-cholmod based cholesky decompositions</strike>
 -- Kerby's PR makes use of Patsy to process formula on every group, which possibly can be slower. I need to figure out an alternate way to get this done
-
+<br/>
 -- Documentation and Unit tests</td>
   </tr>
   <tr>
@@ -143,9 +144,8 @@ Week 4, Week 5
 June 15 - June 21, 
 June 22 - June 28</td>
     <td>
---  ~~Implementation of crossed random effects support using non-cholmod support~~
+--  <strike>Implementation of crossed random effects support using non-cholmod support</strike>
 -- Support for heteroscedastic residual errors, add notebooks explaining everything with examples
-
 -- Tests and documentation
 </td>
   </tr>
@@ -155,19 +155,25 @@ Week 6
 June 29 - July 5
 </td>
     <td>
--- ~~Implement support for variance components models for constrained random effects~~
---  
+-- <strike>Implement support for variance components models for constrained random effects</strike>
+--  Kerby mentions about adding time-series like covariances at the top-level, which I need to read about
+
 
 -- Tests and Documentation</td>
   </tr>
   <tr>
     <td>Midterm Deliverables</td>
     <td>
---  ~~A generic non cholmod for sparse calculations~~
+--  <strike>A generic non cholmod for sparse calculations</strike>
 
---  ~~Support  for crossed random effects~~
+--  <strike>Support  for crossed random effects<strike>
 
---  ~~Support for specifying variance component models~~
+--  <strike>Support for specifying variance component models</strike>
+
+-- Support for heteroskedasticity 
+-- Improvements, fixes and notebooks for Kerby's PR: More examples, unit tests, A better way to handle formula over the current approach
+--  Benchmarking, Cythonizing wherever required[This is too vague right now]
+
 </td>
   </tr>
   <tr>
