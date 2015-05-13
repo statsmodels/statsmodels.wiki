@@ -120,7 +120,7 @@ Week 1
 May 25 - May 31
 </td>
     <td>
--- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models Books, such as the one by <a href=  ="http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991/">West</a>
+-- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models Books, such as the one by <a href=  ="http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991/">West(http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991/)</a>
  <br/>
 -- Documentation and Unit tests</td>
   </tr>
@@ -166,7 +166,7 @@ June 29 - July 5
     <td>
 --  <strike>A generic non cholmod for sparse calculations</strike>
 
---  <strike>Support  for crossed random effects<strike>
+--  <strike>Support  for crossed random effects</strike>
 
 --  <strike>Support for specifying variance component models</strike>
 
