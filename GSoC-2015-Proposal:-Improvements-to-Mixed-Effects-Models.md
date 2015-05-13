@@ -76,11 +76,11 @@
 
     *  From a user point of view the main features that have been lacking include:
 
-        * **Variance Component models**: Though distinct random effects can be constrained to be independent, the variances are not constrained to be equal
+        * ~~**Variance Component models**: Though distinct random effects can be constrained to be independent, the variances are not constrained to be equal~~ This was implemented in [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363)
 
         * **Heteroscedastic Residual errors: **Related issue(tangentially): [https://github.com/statsmodels/statsmodels/issues/1948](https://github.com/statsmodels/statsmodels/issues/1948)
 
-        * **Crossed Random Effects/Nested Random Effects**: The current model of mixed_linear module allows to model only random effect arising out of single factor. Cross-classified data where several factors are expected to have random effects, thus can’t be modeled. Examples of such studies will include gene expression studies where certain set of genes from different individuals are put under certain categories of stress and their expression level is measured. Patients constitute a random sample of the population and so does the level making such studies more cross-design suitable. Nested random effects can be then taken care of implicitly, where each ‘sample’ might be ‘nested’ with other covariates.  This should also implicitly support for uncorrelated random effects.    Related issue: [https://github.com/statsmodels/statsmodels/issues/1946](https://github.com/statsmodels/statsmodels/issues/1946)
+        * **Crossed Random Effects/~~Nested Random Effects~~**: The current model of mixed_linear module allows to model only random effect arising out of single factor. Cross-classified data where several factors are expected to have random effects, thus can’t be modeled. Examples of such studies will include gene expression studies where certain set of genes from different individuals are put under certain categories of stress and their expression level is measured. Patients constitute a random sample of the population and so does the level making such studies more cross-design suitable. ~~Nested random effects can be then taken care of implicitly, where each ‘sample’ might be ‘nested’ with other covariates.  This should also implicitly support for uncorrelated random effects~~[Implemented in [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363)].    Related issue: [https://github.com/statsmodels/statsmodels/issues/1946](https://github.com/statsmodels/statsmodels/issues/1946)
 
 	
 
@@ -92,7 +92,7 @@ and [https://groups.google.com/forum/#!topic/pystatsmodels/CrHCZkIWj4w](https://
 
     * **Support for crossed random effects:** This would probably be the most challenging part. The plan is to implement a non-cholmod based way to compute the cholesky decomposition of the error covariance matrix D. Two known  approaches are documented in references [1] and [2].  This will also require significant benchmarking against lme4 methods. General methodology is detailed in [12]
 
-    * **Support for variance component models, heteroscedastic residuals**: nlme supports heteroscedasticity[6]. The implementation details are in [3]. This will also possibly require using sparse methods and hence would depend on the above. A non sparse and slower implementation, is however independent from the above.
+    * **Support for ~~variance component models~~, heteroscedastic residuals**: nlme supports heteroscedasticity[6]. The implementation details are in [3]. This will also possibly require using sparse methods and hence would depend on the above. A non sparse and slower implementation, is however independent from the above.
 
     * **Support for other MLE and REML estimation methods**: `lmm` package in R[11] implements several methods for rapid MLE and REML convergence.  Two methods that could likely be ported to statsmodels include: `fastml` and `fastmode` and `fastrml`
 
@@ -120,7 +120,7 @@ Week 1
 May 25 - May 31
 </td>
     <td>
--- Support for heteroscedastic residual errors 
+-- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models Books, such as the one by [West](http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991/) <br/>
 -- Documentation and Unit tests</td>
   </tr>
   <tr>
@@ -131,7 +131,8 @@ June 1- June 7,
 June 8 - June 14
 </td>
     <td>
--- Implement generic class for performing  non-cholmod based cholesky decompositions
+-- ~~Implement generic class for performing  non-cholmod based cholesky decompositions~~
+-- Kerby's PR makes use of Patsy to process formula on every group, which possibly can be slower. I need to figure out an alternate way to get this done
 
 -- Documentation and Unit tests</td>
   </tr>
@@ -142,7 +143,8 @@ Week 4, Week 5
 June 15 - June 21, 
 June 22 - June 28</td>
     <td>
---  Implementation of crossed random effects support using non-cholmod support
+--  ~~Implementation of crossed random effects support using non-cholmod support~~
+-- Support for heteroscedastic residual errors, add notebooks explaining everything with examples
 
 -- Tests and documentation
 </td>
@@ -153,18 +155,19 @@ Week 6
 June 29 - July 5
 </td>
     <td>
--- Implement support for variance components models for constrained random effects
+-- ~~Implement support for variance components models for constrained random effects~~
+--  
 
 -- Tests and Documentation</td>
   </tr>
   <tr>
     <td>Midterm Deliverables</td>
     <td>
---  A generic non cholmod for sparse calculations
+--  ~~A generic non cholmod for sparse calculations~~
 
---  Support  for crossed random effects
+--  ~~Support  for crossed random effects~~
 
---  Support for specifying variance component models
+--  ~~Support for specifying variance component models~~
 </td>
   </tr>
   <tr>
