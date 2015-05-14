@@ -4,66 +4,6 @@
 
  
 
- 
-
-## **Sub-organization:** statsmodels 
-
-##  Student Information
-
-* **Name**:					Saket Choudhary
-
-* **Email**: 					[saketkc@gmail.com](mailto:saketkc@gmail.com)
-
-* **Telephone**: 					+1-213-477-3770
-
-* **Time zone**:					GMT -0800 Pacific Time Zone
-
-* **IRC handle**: 					[saketkc@irc.freenode.net](mailto:saketkc@ircfreenode.net)
-
-* **Source control usernames**:
-
-    * **Github**: 				[https://github.com/saketkc/](https://github.com/saketkc/)
-
-    * **Bitbucket**:				[https://bitbucket.org/saketkc](https://bitbucket.org/saketkc)
-
-* **IM**: 						[saketkc@gmail.com](mailto:saketkc@gmail.com)
-
-* **Twitter**: 					[https://twitter.com/saketkc](https://twitter.com/saketkc)
-
-* **Home Page**:					[http://saket-choudhary.me](http://saket-choudhary.me)
-
-* **Blog**: 
-
-    * [http://statsmodels-mlm-gsoc2015.blogspot.com/](http://statsmodels-mlm-gsoc2015.blogspot.com/)
-
-* **GSoC Blog RSS feed**:
-
-    * [http://statsmodels-mlm-gsoc2015.blogspot.com/feeds/posts/default?alt=rss](http://statsmodels-mlm-gsoc2015.blogspot.com/feeds/posts/default?alt=rss)
-
-* **Other personal information you think we would find relevant**:
-
-    * I was part of GSoC’12 and worked on improving the Slideshow publishing API for OERPub with [Connexions](http://cnx.org/) a Rice University project: [[Proposal](http://www.google-melange.com/gsoc/proposal/public/google/gsoc2012/saketkc/5662278724616192)]
-
-    * As part of GSoC’13, I worked for [Galaxy Project](https://wiki.galaxyproject.org/FrontPage), working on python codebase for implementing changes to the workflow system. A major part of my code didn’t make it to the codebase, I however still contribute to the project. We had a [preprint](http://biorxiv.org/content/early/2014/10/19/010538) submitted for part of our work too. [[Proposal](https://docs.google.com/document/d/1CT7cEArKg2VOY3EPFcNiMNjzMxyKZ1WmgOSMb_wnLPI/edit)]
-
-    * I also participated in GSoC’14 with [BioJS](http://biojs.net/) and implemented a [Human Genetic Variation Viewer](http://biojs.io/d/biojs-vis-hgv) , a manuscript is under submission. [[Proposal](https://docs.google.com/document/d/1CT7cEArKg2VOY3EPFcNiMNjzMxyKZ1WmgOSMb_wnLPI/edit?usp=sharing)]
-
-    * I also contribute occasionally to scipy, pgmpy, homebrew-science  
-
-## University Information
-
-* **University**: 				University Of Southern California	
-
-* **Major**: 				Computational Biology & Bioinformatics
-
-* **Current Year**: 			1st
-
-* Expected Graduation date:	2019
-
-* Degree: 				Ph.D
-
- 
-
 ## Project Proposal Information
 
 * **Proposal Title**: 			Improvements to Mixed Effects Model
@@ -303,6 +243,70 @@ This is more of a scratchpad for picking up examples data(I have not gone throug
 11. lmm in r: [http://cran.r-project.org/web/packages/lmm/lmm.pdf](http://cran.r-project.org/web/packages/lmm/lmm.pdf)
 
 12. Mixed-effects modeling with crossed random effects for subjects and items**: **[http://www.sciencedirect.com/science/article/pii/S0749596X07001398](http://www.sciencedirect.com/science/article/pii/S0749596X07001398)
+
+
+
+ 
+
+## **Sub-organization:** statsmodels 
+
+##  Student Information
+
+* **Name**:					Saket Choudhary
+
+* **Email**: 					[saketkc@gmail.com](mailto:saketkc@gmail.com)
+
+* **Telephone**: 					+1-213-477-3770
+
+* **Time zone**:					GMT -0800 Pacific Time Zone
+
+* **IRC handle**: 					[saketkc@irc.freenode.net](mailto:saketkc@ircfreenode.net)
+
+* **Source control usernames**:
+
+    * **Github**: 				[https://github.com/saketkc/](https://github.com/saketkc/)
+
+    * **Bitbucket**:				[https://bitbucket.org/saketkc](https://bitbucket.org/saketkc)
+
+* **IM**: 						[saketkc@gmail.com](mailto:saketkc@gmail.com)
+
+* **Twitter**: 					[https://twitter.com/saketkc](https://twitter.com/saketkc)
+
+* **Home Page**:					[http://saket-choudhary.me](http://saket-choudhary.me)
+
+* **Blog**: 
+
+    * [http://statsmodels-mlm-gsoc2015.blogspot.com/](http://statsmodels-mlm-gsoc2015.blogspot.com/)
+
+* **GSoC Blog RSS feed**:
+
+    * [http://statsmodels-mlm-gsoc2015.blogspot.com/feeds/posts/default?alt=rss](http://statsmodels-mlm-gsoc2015.blogspot.com/feeds/posts/default?alt=rss)
+
+* **Other personal information you think we would find relevant**:
+
+    * I was part of GSoC’12 and worked on improving the Slideshow publishing API for OERPub with [Connexions](http://cnx.org/) a Rice University project: [[Proposal](http://www.google-melange.com/gsoc/proposal/public/google/gsoc2012/saketkc/5662278724616192)]
+
+    * As part of GSoC’13, I worked for [Galaxy Project](https://wiki.galaxyproject.org/FrontPage), working on python codebase for implementing changes to the workflow system. A major part of my code didn’t make it to the codebase, I however still contribute to the project. We had a [preprint](http://biorxiv.org/content/early/2014/10/19/010538) submitted for part of our work too. [[Proposal](https://docs.google.com/document/d/1CT7cEArKg2VOY3EPFcNiMNjzMxyKZ1WmgOSMb_wnLPI/edit)]
+
+    * I also participated in GSoC’14 with [BioJS](http://biojs.net/) and implemented a [Human Genetic Variation Viewer](http://biojs.io/d/biojs-vis-hgv) , a manuscript is under submission. [[Proposal](https://docs.google.com/document/d/1CT7cEArKg2VOY3EPFcNiMNjzMxyKZ1WmgOSMb_wnLPI/edit?usp=sharing)]
+
+    * I also contribute occasionally to scipy, pgmpy, homebrew-science  
+
+## University Information
+
+* **University**: 				University Of Southern California	
+
+* **Major**: 				Computational Biology & Bioinformatics
+
+* **Current Year**: 			1st
+
+* Expected Graduation date:	2019
+
+* Degree: 				Ph.D
+
+ 
+
+
 
 * **Patches contributed to statsmodels**:
 
