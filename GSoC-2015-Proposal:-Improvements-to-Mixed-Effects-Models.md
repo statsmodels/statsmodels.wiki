@@ -83,20 +83,20 @@ Community Bonding Period
   <tr>
     <td>
 Week 1 
+ <br/>
 
 May 25 - May 31
 </td>
     <td>
--- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models texts. See some reference texts at the end</a>
+-- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models texts. See some reference texts at the end.
  <br/>
 -- Documentation and Unit tests</td>
   </tr>
   <tr>
     <td>
-Week 2 and Week 3
+Week 2 
 
-June 1- June 7, 
-June 8 - June 14
+June 1- June 7
 </td>
     <td>
 -- <strike>Implement generic class for performing  non-cholmod based cholesky decompositions</strike>
@@ -105,16 +105,28 @@ June 8 - June 14
 <br/>
 -- Documentation and Unit tests</td>
   </tr>
+
+<tr>
+    <td>
+Week 3 and Week 4,
+June 8 - June 14
+June 15 - June 21, 
+
+</td>
+    <td>
+-- Support for heteroscedastic residual errors, add notebooks explaining everything with examples
+<br/>
+-- Documentation and Unit tests</td>
+  </tr>
   <tr>
     <td>
-Week 4, Week 5
+ Week 5
 
-June 15 - June 21, 
 June 22 - June 28</td>
     <td>
 --  <strike>Implementation of crossed random effects support using non-cholmod support</strike>
  <br/>
--- Support for heteroscedastic residual errors, add notebooks explaining everything with examples
+-- Add support for autoregressive covariance in the model
  <br/>
 -- Tests and documentation
 </td>
@@ -125,9 +137,8 @@ Week 6
 June 29 - July 5
 </td>
     <td>
--- <strike>Implement support for variance components models for constrained random effects</strike>
- <br/>
---  Kerby mentions about adding time-series like covariances at the top-level, which I need to read about
+
+-- Post-estimation improvements: Add graphics support for two dimensional profile likelihood plots
  <br/>
 
 -- Tests and Documentation</td>
@@ -141,11 +152,11 @@ June 29 - July 5
  <br/>
 --  <strike>Support for specifying variance component models</strike>
  <br/>
--- Support for heteroskedasticity 
+-- Support for heteroskedasticity, autoregressive covariance
  <br/>
 -- Improvements, fixes and notebooks for Kerby's PR: More examples, unit tests, A better way to handle formula over the current approach
  <br/>
---  Benchmarking, Cythonizing wherever required[This is too vague right now]
+--  Benchmarking, Optimisation
  <br/>
 
 </td>
