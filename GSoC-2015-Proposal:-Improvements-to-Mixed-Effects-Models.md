@@ -120,7 +120,7 @@ Week 1
 May 25 - May 31
 </td>
     <td>
--- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models Books, such as the one by <a href=  ="http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991/">West(http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991/)</a>
+-- Improvements on top of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363): Add more unit tests, more notebooks following examples covered in Linear Models texts. See some reference texts at the end</a>
  <br/>
 -- Documentation and Unit tests</td>
   </tr>
@@ -259,6 +259,24 @@ August 18 - August 24</td>
 
 
 I have deliberately kept the last two weeks as buffer periods in order to accommodate any pending/overdue tasks from previous weeks.
+
+**References For Examples/Data**
+This is more of a scratchpad for picking up examples data(I have not gone through all of them)
+
+1. [Linear Mixed Models: A Practical Guide Using Statistical Software,  Brady T. West et al.](http://www.amazon.com/Linear-Mixed-Models-Practical-Statistical/dp/1466560991)
+
+2. [Mixed-Effects Models in S and S-PLUS by Pinhero & Bates](http://www.amazon.com/Mixed-Effects-Models-S-PLUS-Statistics-Computing/dp/147578144X)
+
+3. [Mixed Models: Theory and Applications with R by  Eugene Demidenko](http://www.amazon.com/Mixed-Models-Theory-Applications-R/dp/1118091574)
+
+4. [Linear Mixed-Effects Models Using R: A Step-by-Step Approach by Andrzej Galecki et al.]  (http://www.amazon.com/Linear-Mixed-Effects-Models-Using-Step/dp/1461438993/)
+
+5. [xtmixed examples](http://blog.stata.com/tag/xtmixed/)
+
+6. [lme4 examples](http://lme4.r-forge.r-project.org/book/)
+
+7. [lme4 preprint: Fitting Linear Mixed-Effects Models using lme4](http://arxiv.org/abs/1406.5823)
+
 
 **References**:
 
