@@ -38,6 +38,33 @@ and [https://groups.google.com/forum/#!topic/pystatsmodels/CrHCZkIWj4w](https://
 
     * **Support for nonlinear mixed effect models**: This would be an optional goal, given nonlinear mixed models have too specific use cases[4]
 
+
+## Things to focus on:
+
+### Cleanup/Improvements/Benchmarking
+1. More notebooks, more examples, more unit tests
+
+2. Rigorous benchmarking of [Kerby's PR](https://github.com/statsmodels/statsmodels/pull/2363) followed by optimization wherever possible(Cythonising can possibly be avoided unless really essential)
+
+3. Optimisation using sparse matrices? 
+
+4. The vcomp formula should be parsed once and for all rather than reparsing for each group from scratch as in the current implementation.
+
+
+5. Figure out the best `scipy` optimiser for our use case
+### New Features
+
+3. Support for autoregressive covariance in the model
+
+4. Support for heteroscedastic residuals
+
+5. [Graphics]  Two-dimensional profile likelihood plots of random effects params
+
+6. A separated Mixed-design ANOVA convenience class? (Need to readup on Mixed design Anova!)
+
+7. More post-estimation enhancements: More plots for visualising random effects
+
+
 * **Proposal Detailed Description/Timeline**:
 
 <table>
