@@ -65,7 +65,7 @@ and [https://groups.google.com/forum/#!topic/pystatsmodels/CrHCZkIWj4w](https://
 7. More post-estimation enhancements: More plots for visualising random effects
 
 
-* **Proposal Detailed Description/Timeline**:
+## Proposal Detailed Description/Timeline:
 
 <table>
   <tr>
