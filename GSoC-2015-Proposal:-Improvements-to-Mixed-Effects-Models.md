@@ -94,14 +94,16 @@ May 25 - May 31
   </tr>
   <tr>
     <td>
-Week 2 
+Week 2 and Week 3
 
-June 1- June 7
+June 1- June 7,
+June 8 - June 14
+
 </td>
     <td>
 -- <strike>Implement generic class for performing  non-cholmod based cholesky decompositions</strike>
  <br/>
--- Kerby's PR makes use of Patsy to process formula on every group, which possibly can be slower. I need to figure out an alternate way to get this done
+-- Support for heteroscedastic residual errors, add notebooks explaining everything with examples
 <br/>
 -- Documentation and Unit tests</td>
   </tr>
@@ -109,12 +111,12 @@ June 1- June 7
 <tr>
     <td>
 Week 3 and Week 4,
-June 8 - June 14
+
 June 15 - June 21, 
 
 </td>
     <td>
--- Support for heteroscedastic residual errors, add notebooks explaining everything with examples
+-- Kerby's PR makes use of Patsy to process formula on every group, which possibly can be slower. I need to figure out an alternate way to get this done
 <br/>
 -- Documentation and Unit tests</td>
   </tr>
