@@ -2,6 +2,10 @@ Welcome to the statsmodels wiki!
 
 [![Coverage Status](https://coveralls.io/repos/statsmodels/statsmodels/badge.png?branch=master)](https://coveralls.io/r/statsmodels/statsmodels?branch=master)       [![Build Status](https://travis-ci.org/statsmodels/statsmodels.svg?branch=master)](https://travis-ci.org/statsmodels/statsmodels)
 
+## SciPy 2015 Spring Ideas 
+
+Find ideas to spring on [here](https://twitter.com/joewalnes/status/592822628655767554)
+
 ## Examples
 
 On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples) you will find a collection of user-contributed examples, tutorials, and recipes for `statsmodels`. Please post your own!
