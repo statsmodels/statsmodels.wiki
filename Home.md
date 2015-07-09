@@ -2,9 +2,9 @@ Welcome to the statsmodels wiki!
 
 [![Coverage Status](https://coveralls.io/repos/statsmodels/statsmodels/badge.png?branch=master)](https://coveralls.io/r/statsmodels/statsmodels?branch=master)       [![Build Status](https://travis-ci.org/statsmodels/statsmodels.svg?branch=master)](https://travis-ci.org/statsmodels/statsmodels)
 
-## SciPy 2015 Spring Ideas 
+## SciPy 2015 Sprint Ideas 
 
-Find ideas to spring on [here](https://twitter.com/joewalnes/status/592822628655767554)
+Find ideas to sprint on [here](https://twitter.com/joewalnes/status/592822628655767554)
 
 ## Examples
 
