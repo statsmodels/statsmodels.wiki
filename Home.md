@@ -4,7 +4,7 @@ Welcome to the statsmodels wiki!
 
 ## SciPy 2015 Sprint Ideas 
 
-Find ideas to sprint on [here](https://twitter.com/joewalnes/status/592822628655767554)
+Find ideas to sprint on [here](https://github.com/statsmodels/statsmodels/wiki/SciPy-2015-Sprint-Topics)
 
 ## Examples
 
