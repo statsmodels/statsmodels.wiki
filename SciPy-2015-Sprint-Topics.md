@@ -12,6 +12,7 @@ Intermediate
 * Move deprecated pandas statistical modeling to statsmodels
   * [Pandas Issue](https://github.com/pydata/pandas/issues/6077)
 * Make a wrapper so that any model will fit in to scikit-learn API for use in [Pipelines](http://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+* Contribute example notebooks
 
 
 Advanced
