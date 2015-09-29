@@ -13,11 +13,14 @@ This page contains an overview of models models available _and_ missing in Stats
     * Generalized Linear Models (GLM) - **Ready**
     * Robust Linear Models - **Ready**
     * Limited Dependent Variable Models
-        * Problt, Logit - **Ready**
+        * Probit, Logit - **Ready**
         * Multinomial Regression - **Ready**
+    * Count data
+        * Poisson, Negative Binomial - **Ready**
+        * Zero inflated, hurdle models - **Barely started**
 2. Time Series
     * ARMA, ARIMA - **Ready**
-    * Seasonal ARIMA - **Not Started**
+    * Seasonal ARIMA - **Ready**
     * Unit Root Testing 
         * Augmented Dickey Fuller - **Ready**
         * Phillips Perron - **Not started**
@@ -27,6 +30,8 @@ This page contains an overview of models models available _and_ missing in Stats
         * Impulse Responses  - **Ready**
         * factor models - **Not started**
         * Factor Augmented VAR  - **Not started**
+    * statespace models
+        * unobserved components - **Ready**
     * Cointegration Testing
         * Engle granger - ??
         * DOLS, FM-OLS - **Not started**
@@ -34,8 +39,10 @@ This page contains an overview of models models available _and_ missing in Stats
     * Univariate ARCH Models - **Not started**
     * Multivariate ARCH Models - **Not started**
 3. Panel - **WIP**
+    * Linear Panel data models - **WIP**
     * Generalized Estimating Equations (GEE) - **Ready**
-    * Mixed effects models - **WIP** 
+    * Linear Mixed effects models - **Ready** (**Incomplete**)
+    * Generalized Linear Mixed Effects models (Mixed GLM) - **WIP**
     * dynamic panel data (LIML or system GMM)  - **Missing** 
 4. Systems of Equations
     * SUR, Simultaneous Equations, 3SLS - **WIP**
