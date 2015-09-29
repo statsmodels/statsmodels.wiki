@@ -55,6 +55,7 @@ see also list in Agrist and Pischke (which I haven't read), and survey articles 
 - fully parametric and fully specified system of equations
   (I guess Greene's survey articles are in here. I guess mixed models also belong here.)
 
+graphical models (extra, tool)
 
 Notes
 -----
