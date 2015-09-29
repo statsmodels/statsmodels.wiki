@@ -41,7 +41,7 @@ see also list in Agrist and Pischke (which I haven't read), and survey articles 
 
  - inverse probability weighted and double robust estimators (e.g. teffects in Stata)
  - propensity score matching and similar matching methods
- - regression continuity design (no idea yet)
+ - regression discontinuity design (no idea yet)
  - difference in differences  (is there anything to support in a stats package?)
 
 
