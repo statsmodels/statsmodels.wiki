@@ -79,6 +79,9 @@ Please post your contributions below!
 + Basic proportional hazards regression in Statsmodels, R, and Stata [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/epie6pcdk1rgb10zcd5v.ipynb)
 
++ Survival analysis of NHANES III data [HTML View]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/elrb0pu8djecxgf17ozahd7gsqzoy1zg.ipynb)
+
 + Diagnostics for proportional hazards regression models [HTML View]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/hyw87uy0cgc1bi9epg0t.ipynb)
 
