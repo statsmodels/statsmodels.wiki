@@ -6,13 +6,6 @@ The following is a collection of references that mention statsmodels, in most ca
 Journal articles
 ----------------
 
-2016
-~~~~
-
-- De Nadai, M. and Vieriu, R.~L. and Zen, G. and Dragicevic, S. and Naik, N. and Caraviello, M. and Hidalgo, C.~A. and Sebe, N. and Lepri, B. 2016. "Are Safer Looking Neighborhoods More Lively? A Multimodal Investigation into Urban Life" ACM Multimedia 2016. Forthcoming. http://arxiv.org/abs/1608.00462.
-
-  Quote: "Most of the computation of this article was done using free  software  and  we  are  indebted  to  the  developers  and maintainers of the following packages:  python, pandas, scikits.statsmodels, pysal to mention only a few."
-
 2014
 ~~~~
 
@@ -86,6 +79,10 @@ Journal articles
 
 Conference Articles
 -------------------
+
+- De Nadai, M. and Vieriu, R.~L. and Zen, G. and Dragicevic, S. and Naik, N. and Caraviello, M. and Hidalgo, C.~A. and Sebe, N. and Lepri, B. 2016. "Are Safer Looking Neighborhoods More Lively? A Multimodal Investigation into Urban Life" ACM Multimedia 2016. Forthcoming. http://arxiv.org/abs/1608.00462.
+
+  Quote: "Most of the computation of this article was done using free  software  and  we  are  indebted  to  the  developers  and maintainers of the following packages:  python, pandas, scikits.statsmodels, pysal to mention only a few."
 
 - Buschmeier, Hendrik, and Marcin Wlodarczak. 2013. “TextGridTools: A TextGrid Processing and Analysis Toolkit for Python.” In Tagungsband Der 24. Konferenz Zur Elektronischen Sprachsignalverarbeitung (ESSV 2013). [[http://pub.uni-bielefeld.de/publication/2561620]].
 
