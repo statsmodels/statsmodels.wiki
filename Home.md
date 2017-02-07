@@ -17,7 +17,7 @@ see [Google Summer of Code 2017](https://github.com/statsmodels/statsmodels/wiki
 
 ## Ideas, Proposals
 
-If you are looking for ideas about what to contribute to statsmodels, or ideas for missing extensions, then there are older proposals and a collection of SMEPS available. However, most of the planning and discussion of extensions to statsmodels is not in the github issues.
+If you are looking for ideas about what to contribute to statsmodels, or ideas for missing extensions, then there are older proposals and a collection of SMEPS available. However, most of the planning and discussion of extensions to statsmodels is now in the github issues.
 
 An older page for a list of ideas and some ongoing projects is :
 
