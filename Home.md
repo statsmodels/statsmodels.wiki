@@ -2,10 +2,6 @@ Welcome to the statsmodels wiki!
 
 [![Coverage Status](https://coveralls.io/repos/statsmodels/statsmodels/badge.png?branch=master)](https://coveralls.io/r/statsmodels/statsmodels?branch=master)       [![Build Status](https://travis-ci.org/statsmodels/statsmodels.svg?branch=master)](https://travis-ci.org/statsmodels/statsmodels)
 
-## SciPy 2015 Sprint Ideas 
-
-Find ideas to sprint on [here](https://github.com/statsmodels/statsmodels/wiki/SciPy-2015-Sprint-Topics)
-
 ## Examples
 
 On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples) you will find a collection of user-contributed examples, tutorials, and recipes for `statsmodels`. Please post your own!
@@ -14,16 +10,16 @@ On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples)
 
 ## Google Summer of Code
 
-`statsmodels` participated for seven years in the Google Summer of Code program under the umbrella of the Python Software Foundation, mentoring nine students. 
+`statsmodels` participated for eight years in the Google Summer of Code program under the umbrella of the Python Software Foundation, mentoring twelve students. 
 
-see [Google Summer of Code 2016](https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2016) for information and ideas for the current year.  (*draft version*)
+see [Google Summer of Code 2017](https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2017) for information and ideas for the current year.  (*draft version*)
 
 
 ## Ideas, Proposals
 
-If you are looking for ideas about what to contribute to statsmodels, or ideas for missing extensions, then there are older proposals and a collection of SMEPS available.
+If you are looking for ideas about what to contribute to statsmodels, or ideas for missing extensions, then there are older proposals and a collection of SMEPS available. However, most of the planning and discussion of extensions to statsmodels is not in the github issues.
 
-The main page for a list of ideas and some ongoing projects is :
+An older page for a list of ideas and some ongoing projects is :
 
 + [Ideas for Enhancement Projects](https://github.com/statsmodels/statsmodels/wiki/Ideas-for-Enhancement-Projects)
 
