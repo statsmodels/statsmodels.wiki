@@ -1,5 +1,5 @@
 
-**Note:** *This is currently a draft and mostly a copy of the 2016 page*
+**Note:** *This is currently a draft and partially a copy of the 2016 page*
 
 
 Statsmodels has participated for eight years in GSOC under the umbrella of the the Python Software Foundation.
