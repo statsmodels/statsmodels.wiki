@@ -141,9 +141,6 @@ Other possible projects
 
 **bring your own**
 
-**penalization or regularization approaches for generalized linear or maximum likelihood models** 
-Currently the only models with penalized estimation are L1-penalization for discrete models, and L1/L2 penalization for linear models and Cox proportional hazards models. We don't want to duplicate the excellent facilities of scikit-learn, but there is a large range of use cases and models
-
 **classical multivariate analysis:**
 There are algorithm for some of this in other python packages, but they either don't provide the full statistical model or don't have the associated statistical results for it. This area is currently work in progress and we expect to merge more pull requests before GSOC. However, this is still an area that needs expansion.
 
