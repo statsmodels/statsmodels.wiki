@@ -1,0 +1,34 @@
+# Topic Weeks
+
+some ideas for topic weeks, currently incomplete and not sorted
+(currently biased towards josef-pkt's projects)
+
+These are mainly topics that fit into a week or where a week can provide significant progress
+
+### MNLogit and generic multivariate 2d endog support
+several things fail in postestimation for MNLogit and VAR, or has model specific code to work around the missing generic support, mainly because of 2-dimensional params
+
+### stats: rates and proportion
+several functions in PRs or draft code that should be relatively easy to merge. Second target figure out what is still missing at the end.
+
+### margins
+needs partial refactoring and adding to other models. Some of it should be reasonably straight forward such as adding the missing pieces to GLM and GEE. It is less clear what needs to be done to refactor and enhance the generic parts.
+
+### predict, get_prediction
+get_prediction needs API and design review and be made public. predict_nl is also mainly adding/merging the code. The generic enhancement similar to margin is less clear. (Stata has predict also as part of margins.)
+
+## Treatment effect, IPW
+Many pieces are there as prototype code. Needs work to put it into a proper form, functions and classes. Full support for reusing existing models needs prob_weights in those models.
+second part, another week: causaleffect
+
+## Penalization, Mixin, GAM
+large topic with several partially separate pieces, difficult to get comparison numbers for unit tests in this area.
+- GAM and Mixin
+- Ridge and standalone functions
+- selection (?)
+- more penalization functions and structure
+- Firth and similar
+lots of pieces, but some difficult details that will take time. figuring out unit tests will also take time.
+One possibility is cross-checking different implementations. Another is to "bail out" on some extra results, i.e. declare them as undefined or inverified.
+
+...
