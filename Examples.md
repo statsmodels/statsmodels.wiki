@@ -58,6 +58,8 @@ Please post your contributions below!
                           
 #### Generalized Linear Models
 
++ Ordinary least squares and regression analysis [Youtube Tutorial] (https://www.youtube.com/watch?v=V86gTgL1FRw)
+
 + Logistic regression power analysis using simulation [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/ttstmmi3ushthhkl0g33.ipynb)
 
 + Relative risk logistic regression [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/60n20u2i871xzd7q21gl.ipynb)
