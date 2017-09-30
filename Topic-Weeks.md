@@ -17,11 +17,11 @@ needs partial refactoring and adding to other models. Some of it should be reaso
 ### predict, get_prediction
 get_prediction needs API and design review and be made public. predict_nl is also mainly adding/merging the code. The generic enhancement similar to margin is less clear. (Stata has predict also as part of margins.)
 
-## Treatment effect, IPW
+### Treatment effect, IPW
 Many pieces are there as prototype code. Needs work to put it into a proper form, functions and classes. Full support for reusing existing models needs prob_weights in those models.
 second part, another week: causaleffect
 
-## Penalization, Mixin, GAM
+### Penalization, Mixin, GAM
 large topic with several partially separate pieces, difficult to get comparison numbers for unit tests in this area.
 - GAM and Mixin
 - Ridge and standalone functions
@@ -30,5 +30,18 @@ large topic with several partially separate pieces, difficult to get comparison 
 - Firth and similar
 lots of pieces, but some difficult details that will take time. figuring out unit tests will also take time.
 One possibility is cross-checking different implementations. Another is to "bail out" on some extra results, i.e. declare them as undefined or inverified.
+
+## multivariate basic stats
+correlation, covariance, hypothesis tests, Hotteling's T, ...
+robust estimators
+I (JP) don't have an overview, just bits and pieces in PRs or experimental scripts
+one target: robust, penalized/shrunk covariance or scatter matrices for reuse in multivariate models
+
+## Robust
+perennial topic, large number of PRs, fixes and enhancements with very little unit testing
+Some support in models needs weights iweights, prob_weights or freq_weights.
+main task: come up with unit tests and decide on some corner cases
+and just merge it.
+
 
 ...
