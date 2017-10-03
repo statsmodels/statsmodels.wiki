@@ -30,6 +30,9 @@ needs partial refactoring and adding to other models. Some of it should be reaso
 ### predict, get_prediction
 get_prediction needs API and design review and be made public. predict_nl is also mainly adding/merging the code. The generic enhancement similar to margin is less clear. (Stata has predict also as part of margins.)
 
+### Weights for more models
+e.g. discrete models and robust RLM
+
 ### Treatment effect, IPW
 Many pieces are there as prototype code. Needs work to put it into a proper form, functions and classes. Full support for reusing existing models needs prob_weights in those models.
 second part, another week: causaleffect
