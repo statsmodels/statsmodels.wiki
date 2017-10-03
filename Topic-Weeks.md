@@ -8,6 +8,19 @@ These are mainly topics that fit into a week or where a week can provide signifi
 ### MNLogit and generic multivariate 2d endog support
 several things fail in postestimation for MNLogit and VAR, or has model specific code to work around the missing generic support, mainly because of 2-dimensional params
 
+### GSOC merge: remaining count data models
+last part of count data GSOC 2017 is still open, still needs work
+followup: similar to followup to GP/NBP and zero-inflated if needed.
+followup: support margins (see separate topic)
+
+### GSOC merge: survey methods
+GSOC 2017 is not yet merged, needs review, and possibly more unit tests
+followup: integration with cov_types
+
+### cov_type refactoring
+needs better structure to be able to have more optional keywords describing the model
+e.g. #2827, weights, ...
+
 ### stats: rates and proportion
 several functions in PRs or draft code that should be relatively easy to merge. Second target figure out what is still missing at the end.
 
