@@ -17,6 +17,9 @@ followup: support margins (see separate topic)
 GSOC 2017 is not yet merged, needs review, and possibly more unit tests
 followup: integration with cov_types
 
+### Probability plot - gofplots
+postponed for years, This will take me most of a week, it takes time just to think my way through all the option combinations. We need regression tests based on theoretical expectations and visual inspection. There isn't much comparable in terms of the number of options in other packages, and what there is is almost impossible to get out of the graphs, R and Stata don't allow easy access to the numbers that are in a plot.
+
 ### cov_type refactoring
 needs better structure to be able to have more optional keywords describing the model
 e.g. #2827, weights, ...
