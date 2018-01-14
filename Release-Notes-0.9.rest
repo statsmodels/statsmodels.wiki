@@ -61,7 +61,6 @@ Within ANOVA
 ^^^^^^^^^^^^
 A new class for within, repeated measures ANOVA for balanced data `AnovaRM` is available in `stats.anova`. 
 
-
 discrete: new Count Models
 --------------------------
 
@@ -130,9 +129,46 @@ Thanks to all of the contributors for the 0.8 release (based on git log):
 
 .. note::
 
-   * 
-   * 
-   * 
+   * Aleksandar Karakas
+   * Alex Fortin
+   * Alexander Belopolsky
+   * Brock Mendel
+   * Chad Fulton
+   * Christian Lorentzen
+   * Dave Willmer
+   * Evgeny Zhurko
+   * ftemme
+   * hugovk
+   * Jacob Kimmel
+   * Jamie Morton
+   * jarvmiller
+   * Jasmine Mou
+   * Joon Ro
+   * José Lopez
+   * Josef Perktold
+   * Joses W. Ho
+   * Kerby Shedden
+   * Kernc
+   * Kevin Sheppard
+   * kiwirob
+   * malickf
+   * Maxim Uvarov
+   * Michael Kaminsky
+   * Natasha
+   * Niels Wouda
+   * Pamphile ROY
+   * Peter Quackenbush
+   * Richard Höchenberger
+   * Roman Ring
+   * Scott Tsai
+   * Søren Fuglede Jørgensen
+   * Tom Augspurger
+   * Tony Jiang
+   * tvanzyl
+   * vegcev
+   * weizhongg
+   * Yichuan Liu
+   * zveryansky
 
 These lists of names are automatically generated based on git log, and may not be
 complete.
