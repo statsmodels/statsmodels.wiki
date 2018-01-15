@@ -74,8 +74,10 @@ The new models are:
 * ZeroInflated ...
 
 
+Distributed Estimation
+----------------------
 
-
+* A new class `statsmodels.base.distributed_estimation.DistributedModel` can help fit larger models by distributing the job.
 
 
 Other important improvements
@@ -85,8 +87,42 @@ Time Series
 ^^^^^^^^^^^
 
 * seasonal_decompose: works now vectorized for multiple time series and extrapolates trend to the beginning and end of the sample
-* 
 
+
+Generalized Linear Models
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* A minimal weighted least squares approach is used for the default IRLS fit which is much faster on larger data. 
+* `var_weights` and `freq_weights` are more robustly supported
+* Significant clean-up/rework of the available `families`.
+
+Knockoff FDR Control
+^^^^^^^^^^^^^^^^^^^^
+
+* Contributed by Kerby Shedden
+
+Highest Density Region Boxplot
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* A new diagnostic tool using matplotlib
+
+Lilliefors' Test
+^^^^^^^^^^^^^^^^
+
+* Updated the implementation of Lilliefors' test in statsmodels.stats._lilliefors to include Lilliefors' test for exponential distributions
+
+Vector Error Correction Model (VECM)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The VECM framework developed in this year's GSoC aims to add the support for non-stationary VAR processes to statsmodels.
+Currently, the following topics are implemented (see also this Jupyter-notebook):
+
+* Parameter estimation,
+* forecasting,
+* testing for Granger-causality,
+* testing for instantaneous causality (not on my initial todo-list and may be moved to vector_ar.py to extend the VAR * * * framework's functionality),
+* impulse-response analysis, and
+* lag order selection.
 
 Major Bugs fixed
 ----------------
