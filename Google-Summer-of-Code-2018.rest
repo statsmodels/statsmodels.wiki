@@ -45,11 +45,11 @@ possible ideas for 2018
 
 (initial suggestions, will be revised. This are in addition to the old topics below, or with higher priority this year.)
 
-- Survey methods and adding weighting to GLM, Cox, etc.
+- Survey methods and adding weighting to GLM, Cox, etc. (unmerged GSOC 2017)
 
-- BigGLM and related high dimensional/distributed computing approaches to big regression models
+- BigGLM and related high dimensional/distributed computing approaches to big regression models  (not a priority this year)
 
-- Basic Structural Equations Modeling (SEM)
+- Basic Structural Equations Modeling (SEM)  (not a priority this year, too large)
 
 - various standard econometrics models that are missing or in draft version, see below
 
@@ -61,6 +61,8 @@ possible ideas for 2018
 We would like to have one project that continuous the development of statespace and related models. This is still a large area and student and mentor will need to narrow it down to project proposal that is of interest to the student and the mentor(s).
 
 A couple of possible state space topics, (Chad Fulton):
+
+- automatic forecasting in statespace and other time series model. We have many of the basic time series models but automatic specification, model search, checking for outliers or other properties of time series that are relevant for forecasting are not generally available.
 
 - We now have the Cython smoothers, so the EM algorithm is possible in state space models. We could try to add that to various models.
 - Specific models that are missing: ARFIMA, multivariate unobserved components models, more complex cycles, now-casting type models and (non-state-space) MIDAS models
@@ -77,6 +79,12 @@ Non-state-space:
 - Markov switching VARs are a good topic, and we have the Cython versions of the Hamilton Filter and Smoother, so I think we can do e.g. Krolzig's stuff (I think he develops the EM algorithm for the class he considers).
 - exponential smoothing type models and automatic forecasting.
 
+Post-estimation Inference and diagnostic tests especially for GLM
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+GLM currently has no analysis of deviance, analogue of anova_lm, or similar convenient method to compare nested models. Diagnostic and specification tests, and influence and outlier methods are only available for OLS and partially for WLS. Similar functions for GLM or other nonlinear maximum likelihood models are still missing.
+Some methods are described in the documentation of SAS or other packages.
+
 
 Add Maximum Likelihood Models for other distributions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -92,6 +100,8 @@ mentor: Josef Perktold
 Panel Data
 ~~~~~~~~~~
 
+not a priority for 2018
+
 This is still one large category of basic models that are currently missing in statsmodels. There is a pull request for the standard econometrics model (`PR #1133 <https://github.com/statsmodels/statsmodels/pull/1133>`_ ), but no work for extensions or for dynamic panel data models.
 
 difficulty: intermediate
@@ -101,6 +111,8 @@ mentor: Kevin Sheppard?, Josef Perktold
 
 Mixed Effects Models
 ~~~~~~~~~~~~~~~~~~~~
+
+not a priority for 2018, Kerby Shedden added Bayesian Mixed GLM
 
 statsmodels has now the basic linear mixed effects model. A previous GSOC project build large parts for MixedGLM, but more integration or approximation methods and efficient special case estimators are still needed.
 
@@ -132,7 +144,10 @@ mentor: Kerby Shedden, Josef Perktold
 Propensity score matching, and treatment effects estimation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+High priority but it is a large topic. Needs to be narrowed down depending on interest.
+
 This is another area that is currently missing in statsmodels. There are some projects outside of statsmodels that implement partially implement it in Python. One possibility is to implement the equivalent of Stata's psmatch or the new tseffects, or similar packages in R, or GSOC sized parts of it. `Pr #2288 <https://github.com/statsmodels/statsmodels/pull/2288>`_ has an implementation of the basic parts, related discussion is in `issue #858 <https://github.com/statsmodels/statsmodels/issues/858>`_
+Some related packages are also available in Python with a compatible license.
 
 difficulty: intermediate
 
@@ -144,7 +159,9 @@ Other possible projects
 **bring your own**
 
 **classical multivariate analysis:**
+
 There are algorithm for some of this in other python packages, but they either don't provide the full statistical model or don't have the associated statistical results for it. This area is currently work in progress and we expect to merge more pull requests before GSOC. However, this is still an area that needs expansion.
+update: several new methods like MANOVA and Factor Analysis including rotation have been added in the last year in at least a basic version. 
 
 **other missing standard econometric models:**
 
