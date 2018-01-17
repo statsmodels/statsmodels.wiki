@@ -12,7 +12,7 @@ On [the examples page](https://github.com/statsmodels/statsmodels/wiki/Examples)
 
 `statsmodels` participated for eight years in the Google Summer of Code program under the umbrella of the Python Software Foundation, mentoring twelve students. 
 
-see [Google Summer of Code 2017](https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2017) for information and ideas for the current year.  (*draft version*)
+see [Google Summer of Code 2018](https://github.com/statsmodels/statsmodels/wiki/Google-Summer-of-Code-2018) for information and ideas for the current year.  (*draft version*)
 
 
 ## Ideas, Proposals
