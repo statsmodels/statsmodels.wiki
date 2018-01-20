@@ -64,7 +64,8 @@ We would like to have one project that continuous the development of statespace 
 
 **Automatic Forecasting**
 
-difficulty: intermediate to hard
+difficulty: easy to intermediate
+
 mentor: Chad Fulton
 
 Statsmodels still lacks support for automatic forecasting in statespace and other time series model. We have many of the basic time series models but automatic specification or model search, checking for outliers or other properties of time series that are relevant for forecasting are not generally available.
@@ -73,6 +74,7 @@ Statsmodels still lacks support for automatic forecasting in statespace and othe
 **A couple of possible state space topics**
 
 difficulty: intermediate to hard
+
 mentor: Chad Fulton
 
 - Markov-Switching VARs: We have the Cython versions of the Hamilton Filter and Smoother, so I think we can do e.g. Krolzig's stuff (I think he develops the EM algorithm for the class he considers).
@@ -94,6 +96,11 @@ Post-estimation Inference and diagnostic tests especially for GLM
 
 GLM currently has no analysis of deviance, analogue of anova_lm, or similar convenient method to compare nested models. Diagnostic and specification tests, and influence and outlier methods are only available for OLS and partially for WLS. Similar functions for GLM or other nonlinear maximum likelihood models are still missing.
 Some methods are described in the documentation of SAS or other packages.
+This will for most parts a collection of functions similar to what is available for OLS.
+
+difficulty: easy to intermediate
+
+mentor: Josef Perktold, Kerby Shedded
 
 
 Add Maximum Likelihood Models for other distributions - Survival and Failure Times
