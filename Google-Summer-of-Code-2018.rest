@@ -66,7 +66,7 @@ We would like to have one project that continuous the development of statespace 
 
 difficulty: easy to intermediate
 
-mentor: Chad Fulton
+mentor: Chad Fulton, Josef Perktold
 
 Statsmodels still lacks support for automatic forecasting in statespace and other time series model. We have many of the basic time series models but automatic specification or model search, checking for outliers or other properties of time series that are relevant for forecasting are not generally available.
 
@@ -75,7 +75,7 @@ Statsmodels still lacks support for automatic forecasting in statespace and othe
 
 difficulty: intermediate to hard
 
-mentor: Chad Fulton
+mentor: Chad Fulton, Josef Perktold
 
 - Markov-Switching VARs: We have the Cython versions of the Hamilton Filter and Smoother, so I think we can do e.g. Krolzig's stuff (I think he develops the EM algorithm for the class he considers).
 - We now have the Cython smoothers, so the EM algorithm is possible in state space models. We could try to add that to various models.
@@ -100,7 +100,7 @@ This will for most parts a collection of functions similar to what is available 
 
 difficulty: easy to intermediate
 
-mentor: Josef Perktold, Kerby Shedded
+mentor: Josef Perktold, Kerby Shedden
 
 
 Add Maximum Likelihood Models for other distributions - Survival and Failure Times
@@ -112,7 +112,7 @@ Note: New count models have been developed during GSOC 2017.
 
 difficulty: easy to intermediate
 
-mentor: Josef Perktold
+mentor: Josef Perktold, Kerby Shedden
 
 
 Extensions to State Space Models
@@ -124,7 +124,7 @@ see above
 
 difficulty: intermediate to hard
 
-mentor: Chad Fulton
+mentor: Chad Fulton, Josef Perktold
 
 
 Survival Models
@@ -144,7 +144,7 @@ High priority but it is a large topic. Needs to be narrowed down depending on in
 
 This is another area that is currently missing in statsmodels. There are some projects outside of statsmodels that partially implement it in Python. One possibility is to implement the equivalent of Stata's psmatch or the new tseffects, or similar packages in R, or GSOC sized parts of it. `Pr #2288 <https://github.com/statsmodels/statsmodels/pull/2288>`_ has an implementation of the basic parts, related discussion is in `issue #858 <https://github.com/statsmodels/statsmodels/issues/858>`_
 Some related packages are also available in Python with a compatible license.
-Other areas are inverse probability weighting, regression discontinuity, causal inference. (Some parts have draft versions in PRs.)
+Other areas are inverse probability weighting, regression discontinuity, difference in difference type of causal inference. (Some parts have draft versions in PRs.)
 
 difficulty: intermediate
 
@@ -154,25 +154,15 @@ mentor: Josef Perktold, Kerby Shedden
 Panel Data
 ~~~~~~~~~~
 
-not a priority for 2018
+Dynamic panel data models are an important category of models that are not yet available in Python. The objective is to implement system estimators similar to what is available in other econometrics packages, e.g. xtabond in Stata.
+Blundell and Bond (1998) Arellano and Bond (1991) Arellano and Bover (1995)
 
-This is still one large category of basic models that are currently missing in statsmodels. There is a pull request for the standard econometrics model (`PR #1133 <https://github.com/statsmodels/statsmodels/pull/1133>`_ ), but no work for extensions or for dynamic panel data models. Standard linear panel data models are not largely covered by the linearmodels package https://pypi.python.org/pypi/linearmodels. Dynamic panel data models are not yet available in Python.
+Static panel data models are not not a priority for 2018. The following is just the current status as reference.
+Panel data models is still one large category of basic models that are currently missing in statsmodels. There is a pull request for the standard econometrics model (`PR #1133 <https://github.com/statsmodels/statsmodels/pull/1133>`_ ). Standard linear panel data models are now largely covered by the linearmodels package https://pypi.python.org/pypi/linearmodels. 
 
 difficulty: intermediate
 
-mentor: Kevin Sheppard?, Josef Perktold
-
-
-Mixed Effects Models
-~~~~~~~~~~~~~~~~~~~~
-
-not a priority for 2018, Kerby Shedden added Bayesian Mixed GLM
-
-statsmodels has now the basic linear mixed effects model. A previous GSOC project build large parts for MixedGLM, but more integration or approximation methods and efficient special case estimators are still needed.
-
-difficulty: hard
-
-mentor: Kerby Shedden, Josef Perktold
+mentor: Kevin Sheppard, Josef Perktold
 
 
 Other possible projects
