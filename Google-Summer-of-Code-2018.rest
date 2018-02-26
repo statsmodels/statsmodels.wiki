@@ -53,9 +53,9 @@ One high priority area is to continue our good coverage of time series models, s
 Other topics with higher priority in 2018 are
 
 - parametric survival and failure time models
+- Post-estimation Inference and Diagnostics for GLM and discrete models
 - Poisson or GLM estimation of survival or failure time models with grouped or interval censored observations
 - Treatment effect estimation, Causality, Propensity score methods, needs to be narrowed down to a feasible plan
-- Post-estimation Inference and Diagnostics for GLM and discrete models
 
 possible topics in statespace and time series models
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -94,9 +94,11 @@ mentor: Chad Fulton, Josef Perktold
 Post-estimation Inference and diagnostic tests especially for GLM
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-GLM currently has no analysis of deviance, analogue of anova_lm, or similar convenient method to compare nested models. Diagnostic and specification tests, and influence and outlier methods are only available for OLS and partially for WLS. Similar functions for GLM or other nonlinear maximum likelihood models are still missing.
+GLM currently has no analysis of deviance, analogue of anova_lm, or similar convenient method to compare nested models. Diagnostic and specification tests, and influence and outlier methods are only available for OLS and partially for WLS. The third part of diagnostics are plots like regression or residual plot to help the visual inspection of the appropriateness of the model specification. Similar functions for GLM or other nonlinear maximum likelihood models are still missing.
 Some methods are described in the documentation of SAS or other packages.
 This will for most parts a collection of functions similar to what is available for OLS.
+
+preliminary work for outlier and influence measures are in https://github.com/statsmodels/statsmodels/issues/4268 which also contains links to other diagnostic issues.
 
 difficulty: easy to intermediate
 
@@ -107,6 +109,7 @@ Add Maximum Likelihood Models for other distributions - Survival and Failure Tim
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This is a relatively easy project in the sense that it can largely follow the existing patterns of current models. There is a large variety of distributions that can be added as Maximum Likelihood Models. This year the priority will be for parametric survival or failure time models, especially accelerated failure time models and similar. Some examples are exponential, Weibull, Generalized Gamma. References are available in the documentation for the corresponding models in R or Stata.
+Some preliminary work and references are now in https://github.com/statsmodels/statsmodels/issues/4217 .
 
 Note: New count models have been developed during GSOC 2017.
 
