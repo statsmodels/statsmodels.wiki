@@ -35,17 +35,17 @@ In contrast to previous years, in 2019 we are mainly interested in some advanced
 
 Note the difficulty level depends on the statistics/econometrics background and on the familiarity with the current statsmodels code. 
 
-common to all projects:
+**Common requirements to all projects:**
 
- - **domain-specific** knowledge: high level of statistics or econometrics knowledge for the specific topic
- - **programming language:** Python, intermediate level
+- **domain-specific** knowledge: high level of statistics or econometrics knowledge for the specific topic
+- **programming language:** Python, intermediate level, familiarity with numpy
 
-possible ideas for 2019 
+Possible ideas for 2019 
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 (initial suggestions, will be revised. More details and are listed below)
 
-One high priority area is to continue our good coverage of time series models, specifically extensions to statespace model, and work on VAR/VECM/SVAR: 
+One high priority area is to continue our good coverage of time series models, specifically extensions to statespace model and work on VAR/VECM/SVAR: 
 
 - Markov switching VARs (e.g. Krolzig)
 - Nowcasting (e.g. Banbura and Modugno)
@@ -58,24 +58,22 @@ High priority general topics for 2019 outside time series analysis are
 - Treatment effect estimation, Causality, Propensity score methods, needs to be narrowed down to a feasible plan
 - Penalized or regularized generalized method of moments, GMM
 
-possible topics in statespace and time series models
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-We would like to have one project that continuous the development of statespace and related models. This is still a large area and student and mentor will need to narrow it down to project proposal that is of interest to the student and the mentor(s).
-
-
-Extensions to state space model
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Extensions to state space models
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 difficulty: intermediate to hard
 
 mentor: Chad Fulton, Josef Perktold
 
-- Markov-Switching VARs: We have the Cython versions of the Hamilton Filter and Smoother, so I think we can do e.g. Krolzig's stuff (I think he develops the EM algorithm for the class he considers).
+- Markov-Switching VARs: 
+   Statsmodels has the Cython versions of the Hamilton Filter and Smoother. A project can build on this and implement, for example, Krolzig's approach (I think he develops the EM algorithm for the class he considers).
 
-- If someone really liked unobserved components models, a project could be to make a really comprehensive implementation in some way (e.g. Harvey's 1989 book has many more extensions, hypothesis / specification tests, etc. than we have) I think that a really well-developed model could be pretty nice.
+- Improvements to the unobserved components models
+   A project could make a comprehensive implementation of extensions to these models. Harvey's 1989 book has many more extensions, hypothesis / specification tests, etc.
 
-- Nowcasting (e.g. Banbura and Modugno)
+- Nowcasting 
+    Implement approach by Banbura and Modugno or similar
 
 
 Post-estimation Inference and diagnostic tests especially for GLM
@@ -98,13 +96,13 @@ Propensity score matching, and treatment effects estimation
 High priority but it is a large topic. Needs to be narrowed down depending on interest. There are three main classes of statistical methods that comprise this area and that are not yet available in statsmodels. A GSOC project needs to focus on one of those subtopics. The documentation of Stata functions (user packages) or of R packages can be used to provide a specification of the requirements and as base for the unit tests. (Regression continuity design is another method in this area but it is not yet a priority for statsmodels.)
 
 - Inverse Probability weighting (IPW) and doubly robust estimators
-  In this type of models, treatment effects are estimated by a weighted, linear or nonlinear regression, where weights are based on propensity scores that are estimated in a first stage model. A prototype for IPW is available in a pull request. This needs to be rewritten, extended to a full model and to supporting, diagnostic functions.
+   In this type of models, treatment effects are estimated by a weighted, linear or nonlinear regression, where weights are based on propensity scores that are estimated in a first stage model. A prototype for IPW is available in a pull request. This needs to be rewritten, extended to a full model and to supporting, diagnostic functions.
 
 - Propensity score matching 
-  In this type of models the treatment effects are estimated by matching treated and untreated individuals. This project includes implementing matching methods and supporting code for evaluating the goodness of a match, in addition to the implementation of model and results classes. There already exist some Python packages that covers this area and are license compatible.
+   In this type of models the treatment effects are estimated by matching treated and untreated individuals. This project includes implementing matching methods and supporting code for evaluating the goodness of a match, in addition to the implementation of model and results classes. There already exist some Python packages that covers this area and are license compatible.
 
 - Difference in Difference and causal impact in panel setting
-  In this type of models the treatment effects are estimated by a comparing treated and untreated units over time, where some units change their treatment status over time. Prototype models for parts of this are available in pull requests.
+   In this type of models the treatment effects are estimated by a comparing treated and untreated units over time, where some units change their treatment status over time. Prototype models for parts of this are available in pull requests.
 
 difficulty: intermediate, good background for estimation and inference for treatment effects
 
@@ -118,9 +116,11 @@ Statsmodels has now penalized linear or generalized linear models based on penal
 General method of moments and instrumental variables estimator become noisy or ill conditioned (ill posed) if the number of moment conditions or the number of instruments is large relative to the sample size. This can happen either in small samples or in large samples if the number of moment conditions or instruments increases with the sample size.
 Two possible projects in this area are
 
-- In the linear IV model with homoscedastic error, implementation of GMM with many regressors. When the number of regressors is large, the covariance matrix is ill-posed and its inverse is unreliable. Some others have proposed to perform a selection of the instruments such as Donald and Newey (Econometrica, 2001), other to use regularization. Three regularization methods can be implemented: Tikhonov (or ridge), principal components and Landweber Fridman. The regularization parameter needs to be selected as to minimize the approximate Mean Square Error of the estimator as in Carrasco (Journal of Econometrics, 2012).
+- In the linear IV model with homoscedastic error, implementation of GMM with many regressors. 
+    When the number of regressors is large, the covariance matrix is ill-posed and its inverse is unreliable. Some others have proposed to perform a selection of the instruments such as Donald and Newey (Econometrica, 2001), other to use regularization. Three regularization methods can be implemented: Tikhonov (or ridge), principal components and Landweber Fridman. The regularization parameter needs to be selected as to minimize the approximate Mean Square Error of the estimator as in Carrasco (Journal of Econometrics, 2012).
 
-- Estimation of the dynamic panel data model using GMM as in Alvarez and Arellano (Econometrica, 2003). When the time dimension gets larger than 10 or the autoregressive coefficient becomes close to 1, the covariance matrix becomes ill posed and the GMM estimator can be heavily biased. In such cases, regularization will help to reduce the bias. The same regularizations as before should be implemented.
+- Estimation of the dynamic panel data model using GMM as in Alvarez and Arellano (Econometrica, 2003). 
+    When the time dimension gets larger than 10 or the autoregressive coefficient becomes close to 1, the covariance matrix becomes ill posed and the GMM estimator can be heavily biased. In such cases, regularization will help to reduce the bias. The same regularizations as before should be implemented.
 
 difficulty: hard, good background for estimation and inference in GMM
 
