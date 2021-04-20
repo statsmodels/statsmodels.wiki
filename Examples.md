@@ -134,3 +134,6 @@ Please post your contributions below!
 
 + GEE simulation study for regression with nominal data [HTML view]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/wwwlg3z8as0layod22lx.ipynb)
+
++ Time Series Analysis Using ARIMA From Statsmodels [HTML view]
+(https://www.nbshare.io/notebook/136553745/Time-Series-Analysis-Using-ARIMA-From-StatsModels/)
