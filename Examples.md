@@ -21,6 +21,9 @@ Please post your contributions below!
 
 + Getting started: [HTML View](http://nbviewer.ipython.org/3485014),   [IPython Notebook](http://gist.github.com/3484395)
 
+# NOTE: ALL OF THE EXAMPLES HOSTED ON umich.box.com ARE AVAILABLE TO DOWNLOAD FROM kshedden HERE:
+www.dropbox.com/scl/fo/mylhfjbpl2zlc5z5m4prq/h?dl=0&rlkey=li52chs6rcl6lejspde6n0oqf
+
 #### Multiple testing and False Discovery Rates
 
 + Differential expression analysis of gene expression data [HTML View] (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/7kh8amlez7bx3qlqa6aa.ipynb?create=1)
